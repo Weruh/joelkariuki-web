@@ -1,0 +1,243 @@
+﻿:root {
+  --ivory: #FFFFF8;
+  --sand: #E7DCCB;
+  --espresso: #2B1E17;
+  --gold: #C4A962;
+  --tuscan: #2F4F3E;
+  --coal: #0A0A0A;
+  --brand1: #081019;
+  --brand2: #0B2A5E;
+  --brand3: #0F336F;
+  --bg: var(--ivory);
+  --fg: var(--coal);
+  --silk-height: clamp(280px, 50vw, 500px);
+  --silk-radius: 24px;
+  --silk-slider-max: 1100px;
+  --silk-bg: linear-gradient(145deg, rgba(8, 16, 25, .92), rgba(11, 42, 94, .82));
+  --silk-gold: #C4A962;
+  --silk-duration: 1200ms;
+}
+
+*, *::before, *::after {
+  box-sizing: border-box
+}
+
+html {
+  height: 100%
+}
+
+body {
+  min-height: 100%;
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+  background: linear-gradient(145deg, rgba(8, 16, 25, .92), rgba(11, 42, 94, .82));
+  color: var(--fg);
+  font-family: "Playfair Display", serif;
+  line-height: 1.4;
+  -webkit-text-size-adjust: 100%;
+  color: var(--gold);
+
+}
+
+.app-layout {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.page-fade {
+  animation: page-fade-in 600ms ease-out both;
+}
+
+
+.skip-link {
+  position: absolute;
+  left: -9999px;
+  top: auto;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+}
+
+.skip-link:focus {
+  left: 16px;
+  top: 16px;
+  width: auto;
+  height: auto;
+  padding: 10px 12px;
+  border-radius: 999px;
+  background: var(--gold);
+  color: var(--brand1);
+  z-index: 9999;
+}
+
+#content {
+  flex: 1 0 auto;
+  display: block;
+}
+
+:where(h1, h2, h3, h4, h5, h6, p, ul, ol) {
+  margin: 0 0 .75rem
+}
+
+:where(ul, ol) {
+  padding-left: 1.25rem
+}
+
+img, video, canvas {
+  display: block;
+  max-width: 100%;
+  height: auto
+}
+
+.container {
+  width: min(100%, 1200px);
+  margin-inline: auto;
+  padding-inline: clamp(16px, 4vw, 24px);
+}
+
+.section {
+  padding-block: clamp(20px, 6vw, 64px)
+}
+
+.row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: clamp(12px, 3vw, 24px)
+}
+
+.col {
+  min-width: 0;
+  flex: 1 1 0
+}
+
+.silk, .slider, .hero {
+  max-width: 100%;
+  border-radius: var(--silk-radius);
+  overflow: hidden;
+  background: var(--silk-bg);
+}
+
+[class*="container"], [class*="wrapper"], [class*="content"] {
+  max-width: 100%
+}
+
+*[style*="width:"] {
+  max-width: 100%
+}
+
+@media (max-width:640px) {
+  :root {
+    --silk-height: clamp(220px, 48vw, 360px);
+    --silk-radius: 18px;
+  }
+
+  .section {
+    padding-block: clamp(40px, 14vw, 56px);
+  }
+
+  .container {
+    padding-inline: clamp(24px, 8vw, 40px);
+  }
+
+  .row {
+    gap: clamp(18px, 5vw, 24px);
+  }
+}
+
+.scroller {
+  overflow: auto;
+  overscroll-behavior: contain
+}
+
+.scroller::-webkit-scrollbar {
+  height: 8px
+}
+
+body {
+  font-family: "Outfit", sans-serif;
+  color: rgba(43, 30, 23, 0.92);
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: "Playfair Display", serif;
+  font-weight: 700;
+  line-height: 1.2;
+  background: linear-gradient(145deg, #f8f0c6, var(--gold), #8b7841);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.section-eyebrow {
+  font-family: "Outfit", sans-serif;
+  text-transform: uppercase;
+  font-weight: 800;
+  font-size: 0.8rem;
+  letter-spacing: 0.08em;
+  color: var(--luxury-ink-muted, #bfa873);
+}
+
+p, li, small {
+  font-family: "Outfit", sans-serif;
+  color: var(--luxury-ink-muted, #bfa873);
+}
+
+blockquote {
+  font-family: "Playfair", serif;
+  font-style: italic;
+  color: var(--gold);
+  text-shadow:
+    0 0 4px rgba(196, 169, 98, 0.4),
+    0 0 10px rgba(196, 169, 98, 0.25);
+  border-left: 3px solid var(--gold);
+  padding-left: 1rem;
+  margin: 1rem 0;
+}
+
+.button {
+  font-family: "Outfit", sans-serif;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+}
+
+.button--primary {
+  color: var(--brand1);
+  background: linear-gradient(145deg, #f2e6b3, var(--gold));
+}
+
+.button--secondary {
+  color: var(--gold);
+  border: 1px solid var(--gold);
+  background: transparent;
+}
+
+.luxury-text {
+  background: linear-gradient(145deg, #f8f0c6, var(--gold), #8b7841);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+@keyframes page-fade-in {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .page-fade {
+    animation: none;
+  }
+}
+
+.page-fade {
+  animation: page-fade-in 600ms ease-out both;
+}

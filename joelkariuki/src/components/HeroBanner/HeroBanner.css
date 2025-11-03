@@ -1,0 +1,146 @@
+.hero-banner {
+  width: 100%;
+}
+
+.hero-banner__inner {
+  position: relative;
+  display: grid;
+  gap: clamp(0.75rem, 2vw, 1.25rem);
+  place-items: center;
+  text-align: center;
+  min-height: clamp(320px, 55vh, 480px);
+  padding: clamp(2rem, 6vw, 4rem);
+  border-radius: 24px;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  overflow: hidden;
+  box-shadow: 0 28px 70px rgba(0, 0, 0, 0.35);
+  isolation: isolate;
+}
+
+.hero-banner__inner::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(145deg, rgba(8, 16, 25, 0.55), rgba(11, 42, 94, 0.55));
+  backdrop-filter: blur(3px);
+  z-index: -1;
+}
+
+.hero-banner__inner--overlay-light::before {
+  background: linear-gradient(145deg, rgba(8, 16, 25, 0.35), rgba(11, 42, 94, 0.35));
+}
+
+.hero-banner__inner--overlay-soft::before {
+  background: linear-gradient(145deg, rgba(8, 16, 25, 0.45), rgba(11, 42, 94, 0.45));
+}
+
+.hero-banner__inner--overlay-deep::before {
+  background: linear-gradient(145deg, rgba(8, 16, 25, 0.65), rgba(11, 42, 94, 0.7));
+}
+
+.hero-banner__inner--left {
+  text-align: left;
+  align-items: center;
+  justify-items: start;
+}
+
+.hero-banner__inner--right {
+  text-align: right;
+  align-items: center;
+  justify-items: end;
+}
+
+.hero-banner__badge {
+  display: inline-block;
+  margin-bottom: 0.6rem;
+  padding: 0.4rem 0.9rem;
+  border-radius: 999px;
+  font-weight: 800;
+  font-size: 0.78rem;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  background: linear-gradient(145deg, #f8f0c6, var(--gold, #c4a962));
+  color: var(--brand1, #0b1728);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+}
+
+.hero-banner__subtitle {
+  max-width: 62ch;
+  font-size: clamp(0.95rem, 2vw, 1.1rem);
+  line-height: 1.6;
+  color: var(--sand, rgba(255, 255, 248, 0.8));
+}
+
+.hero-banner__title {
+  margin: 0;
+  font-family: "Playfair Display", serif;
+  font-weight: 800;
+  font-size: clamp(2rem, 5vw, 3.2rem);
+  line-height: 1.15;
+  background: linear-gradient(145deg, #f8f0c6, var(--gold, #c4a962), #8b7841);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  text-shadow: 0 4px 40px rgba(0, 0, 0, 0.3);
+}
+
+.hero-banner__subtitle {
+  margin: 0;
+}
+
+.hero-banner__bullets {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  justify-content: center;
+  padding: 0;
+  margin: 0.5rem 0 0;
+  list-style: none;
+}
+
+.hero-banner__inner--left .hero-banner__bullets {
+  justify-content: flex-start;
+}
+
+.hero-banner__inner--right .hero-banner__bullets {
+  justify-content: flex-end;
+}
+
+.hero-banner__bullets li {
+  padding: 0.55rem 1.1rem;
+  border-radius: 999px;
+  border: 1px solid rgba(196, 169, 98, 0.38);
+  background: rgba(8, 16, 25, 0.65);
+  font-size: 0.78rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.25);
+}
+
+.hero-banner__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  justify-content: center;
+  margin-top: 0.5rem;
+}
+
+.hero-banner__inner--left .hero-banner__actions {
+  justify-content: flex-start;
+}
+
+.hero-banner__inner--right .hero-banner__actions {
+  justify-content: flex-end;
+}
+
+@media (max-width: 640px) {
+  .hero-banner__inner {
+    padding: clamp(1.5rem, 7vw, 2.5rem);
+  }
+
+  .hero-banner__bullets li {
+    font-size: 0.7rem;
+  }
+}

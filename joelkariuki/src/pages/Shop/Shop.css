@@ -1,0 +1,226 @@
+﻿.shop-bg {
+    background: linear-gradient(145deg, rgba(8, 16, 25, .92), rgba(11, 42, 94, .82));
+    color: var(--ivory);
+}
+
+.badge {
+    display: inline-block;
+    padding: .4rem .9rem;
+    border-radius: 999px;
+    font-weight: 800;
+    font-size: .78rem;
+    letter-spacing: .05em;
+    text-transform: uppercase;
+    background: var(--gold);
+    color: var(--brand1);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, .25);
+    margin-bottom: .8rem;
+}
+
+.display.xl {
+    font-family: "Playfair Display", serif;
+    font-weight: 800;
+    font-size: clamp(2rem, 5vw, 3.2rem);
+    line-height: 1.15;
+    background: linear-gradient(145deg, #f8f0c6, var(--gold), #8b7841);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.small {
+    color: var(--sand);
+}
+
+.section-gradient {
+    border-radius: 20px;
+    padding: clamp(1rem, 3vw, 1.5rem);
+    background: linear-gradient(145deg, rgba(255, 255, 248, .16), rgba(255, 255, 255, .06));
+    border: 1px solid rgba(196, 169, 98, .35);
+    box-shadow: 0 12px 30px rgba(0, 0, 0, .12);
+    color: var(--ivory);
+}
+
+.h2 {
+    font-family: "Playfair Display", serif;
+    font-weight: 800;
+    font-size: clamp(1.4rem, 3vw, 2rem);
+    line-height: 1.2;
+    color: var(--ivory);
+    display: flex;
+    align-items: center;
+    gap: .6rem;
+}
+
+.h3 {
+    font-family: "Playfair Display", serif;
+    font-weight: 700;
+    font-size: 1.1rem;
+    color: var(--ivory);
+}
+
+.product-grid {
+    display: grid;
+    gap: clamp(1rem, 3vw, 1.5rem);
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+@media (max-width: 1024px) {
+    .product-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 640px) {
+    .product-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+.product-card {
+    display: grid;
+    grid-template-rows: auto 1fr auto auto;
+    gap: .75rem;
+    padding: 1rem;
+    border-radius: 20px;
+    background: linear-gradient(180deg, rgba(255, 255, 248, .18), rgba(255, 255, 248, .08));
+    border: 1px solid rgba(196, 169, 98, .35);
+    box-shadow: 0 10px 28px rgba(0, 0, 0, .12);
+    color: var(--sand);
+    overflow: hidden;
+    transition: transform .18s ease, box-shadow .18s ease, border-color .18s ease;
+}
+
+.product-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 18px 40px rgba(0, 0, 0, .18);
+    border-color: rgba(196, 169, 98, .55);
+}
+
+.product-img {
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    min-height: 200px;
+    border-radius: 14px;
+    background-size: contain;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-color: rgba(8, 16, 25, .65);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: inset 0 0 0 1px rgba(196, 169, 98, .2);
+}
+
+.product-card p {
+    color: rgba(255, 255, 248, .78);
+    font-family: "Outfit", sans-serif;
+    font-size: .98rem;
+    line-height: 1.55;
+}
+
+.btn {
+    display: inline-block;
+    padding: .7rem 1rem;
+    border-radius: 12px;
+    font-weight: 800;
+    text-decoration: none;
+    border: 1px solid transparent;
+    transition: transform .16s ease, box-shadow .16s ease, background .16s ease, color .16s ease;
+}
+
+.btn-gradient {
+    color: var(--brand1);
+    background: linear-gradient(145deg, #f2e6b3, var(--gold));
+    border-color: rgba(196, 169, 98, .8);
+    box-shadow: 0 10px 26px rgba(196, 169, 98, .35), inset 0 1px 0 rgba(255, 255, 255, .5);
+}
+
+.btn-gradient:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 14px 30px rgba(196, 169, 98, .45), inset 0 1px 0 rgba(255, 255, 255, .6);
+}
+
+.btn.disabled,
+.btn[aria-disabled="true"] {
+    pointer-events: none;
+    opacity: .6;
+    filter: grayscale(.1);
+}
+
+.card.prose-large {
+    border-radius: 20px;
+    padding: clamp(1rem, 3vw, 1.5rem);
+    background: linear-gradient(180deg, rgba(255, 255, 248, .18), rgba(255, 255, 255, .06));
+    border: 1px solid rgba(196, 169, 98, .35);
+    box-shadow: 0 12px 28px rgba(0, 0, 0, .12);
+    color: var(--ivory);
+}
+
+.quote {
+    font-family: "Playfair", serif;
+    font-style: italic;
+    font-size: clamp(1.05rem, 2vw, 1.25rem);
+    line-height: 1.55;
+    color: var(--ivory);
+    margin: .75rem 0 .5rem;
+    text-shadow: 0 0 4px rgba(196, 169, 98, .28);
+    border-left: 3px solid var(--gold);
+    padding-left: 1rem;
+}
+
+.small.muted {
+    color: rgba(255, 255, 248, .7);
+}
+
+.section .badge {
+    vertical-align: middle;
+}
+
+a {
+    color: inherit;
+}
+
+@keyframes fadeInRise {
+    from {
+        opacity: 0;
+        transform: translateY(18px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.shop-hero .hero-banner__inner,
+.product-card,
+.card.prose-large,
+.section-gradient {
+    animation: fadeInRise .9s ease-out both;
+}
+
+.product-card:nth-child(2) {
+    animation-delay: .08s;
+}
+
+.product-card:nth-child(3) {
+    animation-delay: .16s;
+}
+
+.section-gradient.luxe-intro {
+    display: grid;
+    gap: .65rem;
+}
+
+.section-gradient.luxe-intro .h3 {
+    margin: 0;
+}
+
+.product-card .btn {
+    justify-self: start;
+}
+
+.card.prose-large.testimonial {
+    backdrop-filter: blur(6px);
+}

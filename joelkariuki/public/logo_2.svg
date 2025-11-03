@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <defs>
+    <style>
+      .bg { fill: #C4A962; }
+      .fg { fill: #0A0A0A; font: 700 28px 'Inter', Arial, sans-serif; }
+    </style>
+  </defs>
+  <circle class="bg" cx="32" cy="32" r="30" />
+  <text class="fg" x="32" y="40" text-anchor="middle">PK</text>
+</svg>
